@@ -18,5 +18,6 @@ public class Ejercicio3 {
                 divisores ++;
             }
         }
+        System.out.println("\nEl numero de divisores de " +numero+ " son: "+divisores);
     }
 }
